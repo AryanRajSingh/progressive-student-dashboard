@@ -1,4 +1,4 @@
-# Progressive Student Dashboard - MySQL Real Activity Version
+# Progressive Student Dashboard
 
 This project is a beginner-friendly full-stack student progress dashboard.
 
