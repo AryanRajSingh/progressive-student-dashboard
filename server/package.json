@@ -1,0 +1,19 @@
+{
+  "name": "student-dashboard-api",
+  "version": "1.0.0",
+  "description": "Backend API for Progressive Student Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "jsonwebtoken": "latest",
+    "morgan": "latest",
+    "mysql2": "latest",
+    "nodemon": "^3.1.14"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Aryan Raj",
+      "email": "aryan.student@example.com",
+      "password": "student123",
+      "role": "student"
+    },
+    {
+      "id": "u2",
+      "name": "Neha Mentor",
+      "email": "mentor@example.com",
+      "password": "mentor123",
+      "role": "mentor"
+    },
+    {
+      "id": "u3",
+      "name": "Rahul Kumar",
+      "email": "rahul.student@example.com",
+      "password": "student123",
+      "role": "student"
+    }
+  ],
+  "courses": [
+    {
+      "id": "c1",
+      "title": "JavaScript Basics",
+      "category": "Frontend",
+      "totalLessons": 10
+    },
+    {
+      "id": "c2",
+      "title": "React Fundamentals",
+      "category": "Frontend",
+      "totalLessons": 12
+    },
+    {
+      "id": "c3",
+      "title": "Backend with Node.js",
+      "category": "Backend",
+      "totalLessons": 8
+    }
+  ],
+  "lessons": [
+    { "id": "l1", "courseId": "c1", "title": "Variables and Data Types", "duration": 25 },
+    { "id": "l2", "courseId": "c1", "title": "Functions", "duration": 30 },
+    { "id": "l3", "courseId": "c1", "title": "Arrays", "duration": 35 },
+    { "id": "l4", "courseId": "c1", "title": "Objects", "duration": 40 },
+    { "id": "l5", "courseId": "c2", "title": "Components", "duration": 30 },
+    { "id": "l6", "courseId": "c2", "title": "Props and State", "duration": 45 },
+    { "id": "l7", "courseId": "c2", "title": "React Hooks", "duration": 50 },
+    { "id": "l8", "courseId": "c3", "title": "Express Server", "duration": 35 },
+    { "id": "l9", "courseId": "c3", "title": "REST APIs", "duration": 45 }
+  ],
+  "progress": [
+    { "studentId": "u1", "courseId": "c1", "completedLessons": 8, "timeSpentMinutes": 240 },
+    { "studentId": "u1", "courseId": "c2", "completedLessons": 5, "timeSpentMinutes": 180 },
+    { "studentId": "u1", "courseId": "c3", "completedLessons": 2, "timeSpentMinutes": 75 },
+    { "studentId": "u3", "courseId": "c1", "completedLessons": 6, "timeSpentMinutes": 190 },
+    { "studentId": "u3", "courseId": "c2", "completedLessons": 9, "timeSpentMinutes": 310 },
+    { "studentId": "u3", "courseId": "c3", "completedLessons": 4, "timeSpentMinutes": 140 }
+  ],
+  "activity": [
+    { "studentId": "u1", "date": "2026-06-07", "minutes": 35 },
+    { "studentId": "u1", "date": "2026-06-08", "minutes": 45 },
+    { "studentId": "u1", "date": "2026-06-09", "minutes": 30 },
+    { "studentId": "u1", "date": "2026-06-10", "minutes": 55 },
+    { "studentId": "u1", "date": "2026-06-11", "minutes": 25 },
+    { "studentId": "u1", "date": "2026-06-12", "minutes": 65 },
+    { "studentId": "u1", "date": "2026-06-13", "minutes": 50 },
+    { "studentId": "u3", "date": "2026-06-07", "minutes": 20 },
+    { "studentId": "u3", "date": "2026-06-08", "minutes": 60 },
+    { "studentId": "u3", "date": "2026-06-09", "minutes": 45 },
+    { "studentId": "u3", "date": "2026-06-10", "minutes": 30 },
+    { "studentId": "u3", "date": "2026-06-11", "minutes": 75 },
+    { "studentId": "u3", "date": "2026-06-12", "minutes": 40 },
+    { "studentId": "u3", "date": "2026-06-13", "minutes": 55 }
+  ]
+}
